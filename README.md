@@ -8,26 +8,6 @@ This repository serves as a learning playground for exploring NestJS framework c
 |---------|-------------|------------------------|--------|----------|
 | **[Task Manager API](./task-manager-api/)** | RESTful API for managing tasks with basic CRUD operations | Controllers, Services, DTOs, Dependency Injection, TypeScript Integration | ✅ Complete | • Get all tasks<br>• Create new tasks<br>• Clean architecture |
 
-### 📁 Project Details
-
-#### 🗂️ Task Manager API
-**Path:** `./task-manager-api/`
-
-A foundational NestJS project demonstrating core framework concepts through a simple task management API.
-
-**Key Learning Points:**
-- NestJS decorators (`@Controller`, `@Get`, `@Post`, `@Injectable`)
-- Dependency injection patterns
-- Service and controller separation
-- TypeScript integration and typing
-- DTOs for data validation
-
-**API Endpoints:**
-- `GET /tasks` - Retrieve all tasks
-- `POST /tasks` - Create a new task
-
-**Tech Stack:** NestJS v11, TypeScript, Express
-
 ## Getting Started
 
 ### Prerequisites
