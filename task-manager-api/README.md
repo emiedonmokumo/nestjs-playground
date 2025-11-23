@@ -8,7 +8,6 @@ A simple REST API built with NestJS for managing tasks. This project serves as a
 - **Create Task**: Add new tasks to the collection
 - **In-Memory Storage**: Tasks are stored in memory (resets on server restart)
 - **TypeScript Support**: Fully typed with DTOs and custom types
-- **Testing Setup**: Unit and E2E tests configured with Jest
 
 ## 🚀 Quick Start
 
@@ -90,12 +89,9 @@ src/
     ├── task.dto.ts       # Data Transfer Object for Task
     ├── tasks.controller.ts   # HTTP route handlers
     ├── tasks.service.ts     # Business logic
-    ├── tasks.module.ts      # Tasks feature module
-    └── *.spec.ts           # Unit tests
+    └── tasks.module.ts      # Tasks feature module
 utils/
 └── types.ts              # Custom TypeScript types
-test/
-└── app.e2e-spec.ts       # End-to-end tests
 ```
 
 ## 🛠️ Key NestJS Concepts Explored
@@ -118,21 +114,12 @@ test/
 - Data validation and type safety
 - Custom TypeScript types for request/response shapes
 
-### 5. Testing
-- Unit testing with Jest
-- End-to-end testing setup
-- Mocking and test coverage
-
 ## 🧪 Available Scripts
 
 - `npm run start` - Start the application
 - `npm run start:dev` - Start in development mode with hot reload
 - `npm run start:prod` - Start in production mode
 - `npm run build` - Build the application
-- `npm run test` - Run unit tests
-- `npm run test:watch` - Run tests in watch mode
-- `npm run test:cov` - Run tests with coverage
-- `npm run test:e2e` - Run end-to-end tests
 - `npm run lint` - Lint and fix code
 - `npm run format` - Format code with Prettier
 
@@ -147,7 +134,6 @@ test/
 
 ### Development Dependencies
 - **TypeScript** - Type-safe JavaScript
-- **Jest** - Testing framework
 - **ESLint** - Code linting
 - **Prettier** - Code formatting
 
@@ -158,7 +144,6 @@ test/
 - Implementing REST API endpoints
 - Working with dependency injection
 - Creating and using DTOs
-- Writing unit and integration tests
 - TypeScript integration and best practices
 
 ## 🔮 Future Enhancements
